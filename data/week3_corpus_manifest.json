@@ -1,0 +1,453 @@
+{
+  "comparison": [
+    {
+      "fixed": {
+        "chunks": 2,
+        "cuts_within_paragraphs": 1,
+        "mid_word_cuts": 1
+      },
+      "paragraph_aware": {
+        "chunks": 2,
+        "cuts_within_paragraphs": 0,
+        "mid_word_cuts": 0
+      },
+      "section": "Secure facial authentication",
+      "source": "docs/GATEMIND_SCOPE_CURRENT.md"
+    },
+    {
+      "fixed": {
+        "chunks": 2,
+        "cuts_within_paragraphs": 1,
+        "mid_word_cuts": 1
+      },
+      "paragraph_aware": {
+        "chunks": 2,
+        "cuts_within_paragraphs": 0,
+        "mid_word_cuts": 0
+      },
+      "section": "Entrance activity intelligence",
+      "source": "docs/GATEMIND_SCOPE_CURRENT.md"
+    },
+    {
+      "fixed": {
+        "chunks": 2,
+        "cuts_within_paragraphs": 1,
+        "mid_word_cuts": 1
+      },
+      "paragraph_aware": {
+        "chunks": 2,
+        "cuts_within_paragraphs": 0,
+        "mid_word_cuts": 0
+      },
+      "section": "System boundaries",
+      "source": "docs/GATEMIND_SCOPE_CURRENT.md"
+    },
+    {
+      "fixed": {
+        "chunks": 1,
+        "cuts_within_paragraphs": 0,
+        "mid_word_cuts": 0
+      },
+      "paragraph_aware": {
+        "chunks": 1,
+        "cuts_within_paragraphs": 0,
+        "mid_word_cuts": 0
+      },
+      "section": "Data governance and review",
+      "source": "docs/GATEMIND_SCOPE_CURRENT.md"
+    },
+    {
+      "fixed": {
+        "chunks": 2,
+        "cuts_within_paragraphs": 1,
+        "mid_word_cuts": 0
+      },
+      "paragraph_aware": {
+        "chunks": 2,
+        "cuts_within_paragraphs": 0,
+        "mid_word_cuts": 0
+      },
+      "section": "Current requirement crosswalk",
+      "source": "docs/GATEMIND_SCOPE_CURRENT.md"
+    },
+    {
+      "fixed": {
+        "chunks": 2,
+        "cuts_within_paragraphs": 1,
+        "mid_word_cuts": 1
+      },
+      "paragraph_aware": {
+        "chunks": 2,
+        "cuts_within_paragraphs": 1,
+        "mid_word_cuts": 0
+      },
+      "section": "Proposed Test Protocol and Boundary Conditions",
+      "source": "docs/week2_requirements.md"
+    },
+    {
+      "fixed": {
+        "chunks": 2,
+        "cuts_within_paragraphs": 1,
+        "mid_word_cuts": 1
+      },
+      "paragraph_aware": {
+        "chunks": 2,
+        "cuts_within_paragraphs": 1,
+        "mid_word_cuts": 0
+      },
+      "section": "Review of the V1 design",
+      "source": "docs/week2_architecture_decisions.md"
+    },
+    {
+      "fixed": {
+        "chunks": 2,
+        "cuts_within_paragraphs": 1,
+        "mid_word_cuts": 1
+      },
+      "paragraph_aware": {
+        "chunks": 2,
+        "cuts_within_paragraphs": 1,
+        "mid_word_cuts": 0
+      },
+      "section": "Failure points and controls",
+      "source": "docs/week3_pipeline_decisions.md"
+    },
+    {
+      "fixed": {
+        "chunks": 1,
+        "cuts_within_paragraphs": 0,
+        "mid_word_cuts": 0
+      },
+      "paragraph_aware": {
+        "chunks": 1,
+        "cuts_within_paragraphs": 0,
+        "mid_word_cuts": 0
+      },
+      "section": "Preparation and Colab execution verification",
+      "source": "docs/week3_pipeline_decisions.md"
+    }
+  ],
+  "compatibility_type": "types.SimpleNamespace",
+  "historical_git_base": "bdaf993",
+  "lineage": [
+    {
+      "access_status": "Project-authored coursework text for local review. No separate public reuse licence verified.",
+      "chunk_id": "GM-be6801d079b0713e041c",
+      "end_char": 427,
+      "owner": "GateMind coursework author",
+      "scope": "current",
+      "section": "Secure facial authentication",
+      "section_start_line": 5,
+      "source": "docs/GATEMIND_SCOPE_CURRENT.md",
+      "source_sha256": "3b4498b55e576612175e6fd3ac468af83fa84bc3d2aaa42f51e82d9e890a5aa3",
+      "source_version": "coursework-scope-freeze-v1",
+      "start_char": 0,
+      "text_sha256": "60d88e221e291e1d51ee238fa62f56eabf5c6bfee53cbe603b3567ec2d2bf215",
+      "topic": "Face/PAD design",
+      "transformation": "markdown-section/paragraph-pack-500-v1"
+    },
+    {
+      "access_status": "Project-authored coursework text for local review. No separate public reuse licence verified.",
+      "chunk_id": "GM-a7596a0883fc91a9288d",
+      "end_char": 833,
+      "owner": "GateMind coursework author",
+      "scope": "current",
+      "section": "Secure facial authentication",
+      "section_start_line": 5,
+      "source": "docs/GATEMIND_SCOPE_CURRENT.md",
+      "source_sha256": "3b4498b55e576612175e6fd3ac468af83fa84bc3d2aaa42f51e82d9e890a5aa3",
+      "source_version": "coursework-scope-freeze-v1",
+      "start_char": 429,
+      "text_sha256": "99d9fb99f9d04504cbbcef22556b5be99943d30dfbe32e0e7648518d063e040f",
+      "topic": "Face/PAD design",
+      "transformation": "markdown-section/paragraph-pack-500-v1"
+    },
+    {
+      "access_status": "Project-authored coursework text for local review. No separate public reuse licence verified.",
+      "chunk_id": "GM-290ce853d738c9cf98cb",
+      "end_char": 337,
+      "owner": "GateMind coursework author",
+      "scope": "current",
+      "section": "Entrance activity intelligence",
+      "section_start_line": 11,
+      "source": "docs/GATEMIND_SCOPE_CURRENT.md",
+      "source_sha256": "3b4498b55e576612175e6fd3ac468af83fa84bc3d2aaa42f51e82d9e890a5aa3",
+      "source_version": "coursework-scope-freeze-v1",
+      "start_char": 0,
+      "text_sha256": "9839cd4be66bb89cfdfe08cd3c32a9087f81c9d0259994c9d51cfb4d48d8d98e",
+      "topic": "Activity design",
+      "transformation": "markdown-section/paragraph-pack-500-v1"
+    },
+    {
+      "access_status": "Project-authored coursework text for local review. No separate public reuse licence verified.",
+      "chunk_id": "GM-cace13d38af2139f8a9c",
+      "end_char": 690,
+      "owner": "GateMind coursework author",
+      "scope": "current",
+      "section": "Entrance activity intelligence",
+      "section_start_line": 11,
+      "source": "docs/GATEMIND_SCOPE_CURRENT.md",
+      "source_sha256": "3b4498b55e576612175e6fd3ac468af83fa84bc3d2aaa42f51e82d9e890a5aa3",
+      "source_version": "coursework-scope-freeze-v1",
+      "start_char": 339,
+      "text_sha256": "f0637b857e03a4ca3082395e9276b7d8fd5893715493f21b916591c8b3b0f610",
+      "topic": "Activity design",
+      "transformation": "markdown-section/paragraph-pack-500-v1"
+    },
+    {
+      "access_status": "Project-authored coursework text for local review. No separate public reuse licence verified.",
+      "chunk_id": "GM-b16d86f1819741277f7c",
+      "end_char": 489,
+      "owner": "GateMind coursework author",
+      "scope": "current",
+      "section": "System boundaries",
+      "section_start_line": 17,
+      "source": "docs/GATEMIND_SCOPE_CURRENT.md",
+      "source_sha256": "3b4498b55e576612175e6fd3ac468af83fa84bc3d2aaa42f51e82d9e890a5aa3",
+      "source_version": "coursework-scope-freeze-v1",
+      "start_char": 0,
+      "text_sha256": "5bb52bf0a3e3ca7fb6c891616537dbbef7515b01fef72bb395eef39121553ad1",
+      "topic": "System boundaries",
+      "transformation": "markdown-section/paragraph-pack-500-v1"
+    },
+    {
+      "access_status": "Project-authored coursework text for local review. No separate public reuse licence verified.",
+      "chunk_id": "GM-a1070dc825da91dbdabe",
+      "end_char": 766,
+      "owner": "GateMind coursework author",
+      "scope": "current",
+      "section": "System boundaries",
+      "section_start_line": 17,
+      "source": "docs/GATEMIND_SCOPE_CURRENT.md",
+      "source_sha256": "3b4498b55e576612175e6fd3ac468af83fa84bc3d2aaa42f51e82d9e890a5aa3",
+      "source_version": "coursework-scope-freeze-v1",
+      "start_char": 491,
+      "text_sha256": "b16bbef5a45a62a535077ad503a37df76cef63e985240fb587d77cbc6649b413",
+      "topic": "System boundaries",
+      "transformation": "markdown-section/paragraph-pack-500-v1"
+    },
+    {
+      "access_status": "Project-authored coursework text for local review. No separate public reuse licence verified.",
+      "chunk_id": "GM-4de974daa9e711a50e9b",
+      "end_char": 453,
+      "owner": "GateMind coursework author",
+      "scope": "current",
+      "section": "Data governance and review",
+      "section_start_line": 23,
+      "source": "docs/GATEMIND_SCOPE_CURRENT.md",
+      "source_sha256": "3b4498b55e576612175e6fd3ac468af83fa84bc3d2aaa42f51e82d9e890a5aa3",
+      "source_version": "coursework-scope-freeze-v1",
+      "start_char": 0,
+      "text_sha256": "640bae8c1b47edd677eb8859d921bd16dc5247a4925bdf72b1f3dae1f9fefec4",
+      "topic": "Data governance",
+      "transformation": "markdown-section/paragraph-pack-500-v1"
+    },
+    {
+      "access_status": "Project-authored coursework text for local review. No separate public reuse licence verified.",
+      "chunk_id": "GM-3815cd371a964a93816f",
+      "end_char": 393,
+      "owner": "GateMind coursework author",
+      "scope": "current",
+      "section": "Current requirement crosswalk",
+      "section_start_line": 27,
+      "source": "docs/GATEMIND_SCOPE_CURRENT.md",
+      "source_sha256": "3b4498b55e576612175e6fd3ac468af83fa84bc3d2aaa42f51e82d9e890a5aa3",
+      "source_version": "coursework-scope-freeze-v1",
+      "start_char": 0,
+      "text_sha256": "e5cc4cc746b8e411e33b3f6b6b461ff374fb5bf2d08e2f107789a9cdda7b9e05",
+      "topic": "Requirements traceability",
+      "transformation": "markdown-section/paragraph-pack-500-v1"
+    },
+    {
+      "access_status": "Project-authored coursework text for local review. No separate public reuse licence verified.",
+      "chunk_id": "GM-e9b8521001b651b9b267",
+      "end_char": 869,
+      "owner": "GateMind coursework author",
+      "scope": "current",
+      "section": "Current requirement crosswalk",
+      "section_start_line": 27,
+      "source": "docs/GATEMIND_SCOPE_CURRENT.md",
+      "source_sha256": "3b4498b55e576612175e6fd3ac468af83fa84bc3d2aaa42f51e82d9e890a5aa3",
+      "source_version": "coursework-scope-freeze-v1",
+      "start_char": 395,
+      "text_sha256": "c4a6211f442d78215bd6a44209791f503deb4f1a6a127041b81deb1b7c978d76",
+      "topic": "Requirements traceability",
+      "transformation": "markdown-section/paragraph-pack-500-v1"
+    },
+    {
+      "access_status": "Project-authored coursework text for local review. No separate public reuse licence verified.",
+      "chunk_id": "GM-6f4c5b9ebc1f8ef119b2",
+      "end_char": 475,
+      "owner": "GateMind coursework author",
+      "scope": "historical",
+      "section": "Proposed Test Protocol and Boundary Conditions",
+      "section_start_line": 67,
+      "source": "docs/week2_requirements.md",
+      "source_sha256": "b20c1887c4f15d53b171a9fecb14ac7f0cc7d75581d0e9f22156a1bbbcdcc43a",
+      "source_version": "git:bdaf993",
+      "start_char": 0,
+      "text_sha256": "a671dcf02685c3711f8cfce088012d69ddf14e0eb70773746b4e6a1de22e3fba",
+      "topic": "Evaluation protocol",
+      "transformation": "markdown-section/paragraph-pack-500-v1"
+    },
+    {
+      "access_status": "Project-authored coursework text for local review. No separate public reuse licence verified.",
+      "chunk_id": "GM-8d49dde9b99e1f44ce5a",
+      "end_char": 834,
+      "owner": "GateMind coursework author",
+      "scope": "historical",
+      "section": "Proposed Test Protocol and Boundary Conditions",
+      "section_start_line": 67,
+      "source": "docs/week2_requirements.md",
+      "source_sha256": "b20c1887c4f15d53b171a9fecb14ac7f0cc7d75581d0e9f22156a1bbbcdcc43a",
+      "source_version": "git:bdaf993",
+      "start_char": 476,
+      "text_sha256": "40210cabd2a607a9735f8c4d472c70148684a436bb64a5ca1e4ad416e62c23ee",
+      "topic": "Evaluation protocol",
+      "transformation": "markdown-section/paragraph-pack-500-v1"
+    },
+    {
+      "access_status": "Project-authored coursework text for local review. No separate public reuse licence verified.",
+      "chunk_id": "GM-82206449ee67bc6b39f7",
+      "end_char": 492,
+      "owner": "GateMind coursework author",
+      "scope": "historical",
+      "section": "Review of the V1 design",
+      "section_start_line": 57,
+      "source": "docs/week2_architecture_decisions.md",
+      "source_sha256": "ec9f1b447cd3c33202e93bb90231c917dadf02c517e7dcb0854f2c7cf93bceda",
+      "source_version": "git:bdaf993",
+      "start_char": 0,
+      "text_sha256": "fb7b25f75941d9273a8482eba79965d611818254924aa47bd44c1f38e3b5389c",
+      "topic": "Historical architecture",
+      "transformation": "markdown-section/paragraph-pack-500-v1"
+    },
+    {
+      "access_status": "Project-authored coursework text for local review. No separate public reuse licence verified.",
+      "chunk_id": "GM-884c33262e3e9c5f6812",
+      "end_char": 801,
+      "owner": "GateMind coursework author",
+      "scope": "historical",
+      "section": "Review of the V1 design",
+      "section_start_line": 57,
+      "source": "docs/week2_architecture_decisions.md",
+      "source_sha256": "ec9f1b447cd3c33202e93bb90231c917dadf02c517e7dcb0854f2c7cf93bceda",
+      "source_version": "git:bdaf993",
+      "start_char": 493,
+      "text_sha256": "6076db5d92bbe5511d4112ea808bf9f932c7543c6111611838a140d1a6e25201",
+      "topic": "Historical architecture",
+      "transformation": "markdown-section/paragraph-pack-500-v1"
+    },
+    {
+      "access_status": "Project-authored coursework text for local review. No separate public reuse licence verified.",
+      "chunk_id": "GM-a43fa8669ba790c74a70",
+      "end_char": 396,
+      "owner": "GateMind coursework author",
+      "scope": "historical",
+      "section": "Failure points and controls",
+      "section_start_line": 35,
+      "source": "docs/week3_pipeline_decisions.md",
+      "source_sha256": "1dc1c02608873eda84d37328ee504ea94d390e97f7425a2c37eb5d9d99638b36",
+      "source_version": "git:bdaf993",
+      "start_char": 0,
+      "text_sha256": "c80833cef5e4067138d7cbbf9fc5dcb2c344cb30fad85049d97ea63ff6192d2e",
+      "topic": "Preparation and lineage",
+      "transformation": "markdown-section/paragraph-pack-500-v1"
+    },
+    {
+      "access_status": "Project-authored coursework text for local review. No separate public reuse licence verified.",
+      "chunk_id": "GM-d1d34e5d2fe03d0fe11d",
+      "end_char": 707,
+      "owner": "GateMind coursework author",
+      "scope": "historical",
+      "section": "Failure points and controls",
+      "section_start_line": 35,
+      "source": "docs/week3_pipeline_decisions.md",
+      "source_sha256": "1dc1c02608873eda84d37328ee504ea94d390e97f7425a2c37eb5d9d99638b36",
+      "source_version": "git:bdaf993",
+      "start_char": 397,
+      "text_sha256": "6a57a4880246252fd503e12ea456481218896f43a1555b5553c69d2b794f4562",
+      "topic": "Preparation and lineage",
+      "transformation": "markdown-section/paragraph-pack-500-v1"
+    },
+    {
+      "access_status": "Project-authored coursework text for local review. No separate public reuse licence verified.",
+      "chunk_id": "GM-d0313c4e374d72c76fa1",
+      "end_char": 221,
+      "owner": "GateMind coursework author",
+      "scope": "historical",
+      "section": "Preparation and Colab execution verification",
+      "section_start_line": 44,
+      "source": "docs/week3_pipeline_decisions.md",
+      "source_sha256": "1dc1c02608873eda84d37328ee504ea94d390e97f7425a2c37eb5d9d99638b36",
+      "source_version": "git:bdaf993",
+      "start_char": 0,
+      "text_sha256": "4d1616c120f4bdc58751eff89ea1e15adaff6423777a09be2b49d861a567b1fc",
+      "topic": "Preparation and lineage",
+      "transformation": "markdown-section/paragraph-pack-500-v1"
+    }
+  ],
+  "max_chars": 500,
+  "output_sha256": {
+    "chunks.pkl": "8ce3657dbfadd3c9aabfc8168ed7a1e5b08bbd3d136ffa39361b53ce810bfcb3",
+    "prepared_chunks.jsonl": "28804e9c10f3dbc30b1ccebb8728c75f92844be5a3b26e6dc6dc7f7c34d6eb58"
+  },
+  "pickle_protocol": 4,
+  "record_count": 16,
+  "schema_version": 1,
+  "source_counts": {
+    "docs/GATEMIND_SCOPE_CURRENT.md": 9,
+    "docs/week2_architecture_decisions.md": 2,
+    "docs/week2_requirements.md": 2,
+    "docs/week3_pipeline_decisions.md": 3
+  },
+  "source_hash_method": "SHA-256 over repository source bytes with CRLF/CR canonicalized to LF",
+  "sources": [
+    {
+      "access_status": "Project-authored coursework text for local review. No separate public reuse licence verified.",
+      "owner": "GateMind coursework author",
+      "sections": [
+        "Secure facial authentication",
+        "Entrance activity intelligence",
+        "System boundaries",
+        "Data governance and review",
+        "Current requirement crosswalk"
+      ],
+      "source": "docs/GATEMIND_SCOPE_CURRENT.md",
+      "source_sha256": "3b4498b55e576612175e6fd3ac468af83fa84bc3d2aaa42f51e82d9e890a5aa3",
+      "source_version": "coursework-scope-freeze-v1"
+    },
+    {
+      "access_status": "Project-authored coursework text for local review. No separate public reuse licence verified.",
+      "owner": "GateMind coursework author",
+      "sections": [
+        "Proposed Test Protocol and Boundary Conditions"
+      ],
+      "source": "docs/week2_requirements.md",
+      "source_sha256": "b20c1887c4f15d53b171a9fecb14ac7f0cc7d75581d0e9f22156a1bbbcdcc43a",
+      "source_version": "git:bdaf993"
+    },
+    {
+      "access_status": "Project-authored coursework text for local review. No separate public reuse licence verified.",
+      "owner": "GateMind coursework author",
+      "sections": [
+        "Review of the V1 design"
+      ],
+      "source": "docs/week2_architecture_decisions.md",
+      "source_sha256": "ec9f1b447cd3c33202e93bb90231c917dadf02c517e7dcb0854f2c7cf93bceda",
+      "source_version": "git:bdaf993"
+    },
+    {
+      "access_status": "Project-authored coursework text for local review. No separate public reuse licence verified.",
+      "owner": "GateMind coursework author",
+      "sections": [
+        "Failure points and controls",
+        "Preparation and Colab execution verification"
+      ],
+      "source": "docs/week3_pipeline_decisions.md",
+      "source_sha256": "1dc1c02608873eda84d37328ee504ea94d390e97f7425a2c37eb5d9d99638b36",
+      "source_version": "git:bdaf993"
+    }
+  ],
+  "transformation": "markdown-section/paragraph-pack-500-v1"
+}

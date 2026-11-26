@@ -1,0 +1,12 @@
+# Preserve byte-level checksums for the new coursework evidence on Windows and Linux.
+/README.md text eol=lf
+/data/prepared_chunks*.jsonl text eol=lf
+/data/week3_corpus_manifest.json text eol=lf
+/data/chunks*.pkl binary
+/docs/GATEMIND_SCOPE_CURRENT.md text eol=lf
+/docs/week4_*.csv text eol=lf
+/docs/week4_*.json text eol=lf
+/docs/week4_data_quality_report.md text eol=lf
+/docs/week4_coverage_by_source.png binary
+/notebooks/week3_corpus_handoff.ipynb text eol=lf
+/notebooks/week4_quality.ipynb text eol=lf

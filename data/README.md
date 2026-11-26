@@ -1,5 +1,15 @@
 # Data Sources and Provenance — GateMind AI
 
+## Current coursework handoff
+
+The supplementary Topic 3 pair is [prepared_chunks.jsonl](prepared_chunks.jsonl) and [chunks.pkl](chunks.pkl), with provenance in the [corpus manifest](week3_corpus_manifest.json). Topic 4 consumes that pair and produces [prepared_chunks_clean.jsonl](prepared_chunks_clean.jsonl) and [chunks_clean.pkl](chunks_clean.pkl). Later document-based coursework should use the reviewed Topic 4 pair. These outputs contain project-authored document excerpts for coursework. Separate controlled research storage holds image/video data and sensitive metadata. [Corpus generation and PKL contract](../docs/week3_corpus_handoff.md) · [Quality report](../docs/week4_data_quality_report.md)
+
+## Original Topic 3 Pathway F
+
+The submitted practice pipeline uses synthetic energy readings. Its original [CSV](processed/prepared_timeseries.csv), [lineage](week3_manifest.json) and [run manifest](pipeline_v1/timeseries/pipeline_manifest.json) remain the historical outputs. Git checkout line-ending conversion can change the byte hash of the extracted CSV in Windows. The repository LF text matches the original manifest hash.
+
+The following sections preserve the historical ambient-source plan. For new design work see the [current scope](../docs/GATEMIND_SCOPE_CURRENT.md).
+
 This folder is reserved for **non-sensitive, license-permitted data and dataset documentation**. Do not upload raw biometric files, photos of participants, PINs, fingerprint templates, access credentials or confidential activity logs to a public repository.
 
 ## Public datasets for ambient-event feasibility

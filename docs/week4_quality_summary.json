@@ -1,0 +1,219 @@
+{
+  "clean_count": 16,
+  "clean_sha256": {
+    "chunks_clean.pkl": "8ce3657dbfadd3c9aabfc8168ed7a1e5b08bbd3d136ffa39361b53ce810bfcb3",
+    "prepared_chunks_clean.jsonl": "28804e9c10f3dbc30b1ccebb8728c75f92844be5a3b26e6dc6dc7f7c34d6eb58"
+  },
+  "duplicate_groups": 0,
+  "excluded_chunk_ids": [],
+  "hard_fail_occurrences": 0,
+  "input_count": 16,
+  "input_sha256": {
+    "chunks.pkl": "8ce3657dbfadd3c9aabfc8168ed7a1e5b08bbd3d136ffa39361b53ce810bfcb3",
+    "prepared_chunks.jsonl": "28804e9c10f3dbc30b1ccebb8728c75f92844be5a3b26e6dc6dc7f7c34d6eb58"
+  },
+  "manual_sample_ids": [
+    "GM-d0313c4e374d72c76fa1",
+    "GM-d1d34e5d2fe03d0fe11d",
+    "GM-a43fa8669ba790c74a70",
+    "GM-884c33262e3e9c5f6812",
+    "GM-e9b8521001b651b9b267",
+    "GM-6f4c5b9ebc1f8ef119b2",
+    "GM-a7596a0883fc91a9288d",
+    "GM-82206449ee67bc6b39f7",
+    "GM-8d49dde9b99e1f44ce5a",
+    "GM-4de974daa9e711a50e9b"
+  ],
+  "quality_gates": {
+    "celebA_spoof": "GO WITH CONDITIONS for controlled research development; HOLD for independent/deployment claims",
+    "digiface_p1": "GO WITH CONDITIONS for synthetic research development; HOLD for resident/deployment claims",
+    "meva": "HOLD for activity training or evaluation",
+    "supplementary_document_corpus": "GO WITH CONDITIONS for local coursework"
+  },
+  "source_coverage": [
+    {
+      "chunks": 9,
+      "percent": 56.25,
+      "source": "docs/GATEMIND_SCOPE_CURRENT.md"
+    },
+    {
+      "chunks": 3,
+      "percent": 18.75,
+      "source": "docs/week3_pipeline_decisions.md"
+    },
+    {
+      "chunks": 2,
+      "percent": 12.5,
+      "source": "docs/week2_architecture_decisions.md"
+    },
+    {
+      "chunks": 2,
+      "percent": 12.5,
+      "source": "docs/week2_requirements.md"
+    }
+  ],
+  "supporting_sha256": {
+    "data/chunks_clean.pkl": "8ce3657dbfadd3c9aabfc8168ed7a1e5b08bbd3d136ffa39361b53ce810bfcb3",
+    "data/prepared_chunks_clean.jsonl": "28804e9c10f3dbc30b1ccebb8728c75f92844be5a3b26e6dc6dc7f7c34d6eb58",
+    "data/week3_corpus_manifest.json": "21b27bcc16ca9109a9713c96163d0ece2c9ab066c1f872fcd85509a8f27e62da",
+    "docs/week4_coverage_by_source.png": "1cb2f613ce72b46154c4bc25db125f722ca73622140ef52c8c45060d15bf5111",
+    "docs/week4_data_quality_report.md": "88bb266e81eb363c62c691b36274da7404be8ae121c9563bb87ef8fd50f05f3b",
+    "docs/week4_duplicate_review.csv": "76c8c9d012b139e16bbff863bc1e18cabe5d179feff60520b2d2468ae4bf0911",
+    "docs/week4_review_decisions.json": "5c5d9ebade35c101a04156933d8c72ec98708c4df87754286d9eabcdb78ff18c",
+    "docs/week4_validation_failures.csv": "23b12fa9e09812852b729e224088055bb7a730dd6cb2a0f5a46b276df8073610",
+    "docs/week4_visual_evidence.json": "287c37e93a5c2045f1a662fdacafc028ebb20149ce3acd216787305ed786847e"
+  },
+  "topic_coverage": [
+    {
+      "chunks": 3,
+      "percent": 18.75,
+      "topic": "Preparation and lineage"
+    },
+    {
+      "chunks": 2,
+      "percent": 12.5,
+      "topic": "Activity design"
+    },
+    {
+      "chunks": 2,
+      "percent": 12.5,
+      "topic": "Evaluation protocol"
+    },
+    {
+      "chunks": 2,
+      "percent": 12.5,
+      "topic": "Face/PAD design"
+    },
+    {
+      "chunks": 2,
+      "percent": 12.5,
+      "topic": "Historical architecture"
+    },
+    {
+      "chunks": 2,
+      "percent": 12.5,
+      "topic": "Requirements traceability"
+    },
+    {
+      "chunks": 2,
+      "percent": 12.5,
+      "topic": "System boundaries"
+    },
+    {
+      "chunks": 1,
+      "percent": 6.25,
+      "topic": "Data governance"
+    }
+  ],
+  "validation_rules": [
+    {
+      "condition": "Nonempty string after stripping",
+      "default_action": "Quarantine",
+      "evidence_ids": [],
+      "failure_count": 0,
+      "failure_percent": 0.0,
+      "rule": "text_present",
+      "severity": "Hard fail",
+      "why": "An empty chunk has no usable evidence"
+    },
+    {
+      "condition": "No replacement or disallowed control characters",
+      "default_action": "Quarantine",
+      "evidence_ids": [],
+      "failure_count": 0,
+      "failure_percent": 0.0,
+      "rule": "no_invalid_char",
+      "severity": "Hard fail",
+      "why": "Corruption can change source meaning"
+    },
+    {
+      "condition": "Exact required keys and values of expected types",
+      "default_action": "Quarantine",
+      "evidence_ids": [],
+      "failure_count": 0,
+      "failure_percent": 0.0,
+      "rule": "metadata_complete",
+      "severity": "Hard fail",
+      "why": "Missing or extra fields break traceability or expose unrelated data"
+    },
+    {
+      "condition": "Allowlisted repository-relative source and nonempty version",
+      "default_action": "Quarantine",
+      "evidence_ids": [],
+      "failure_count": 0,
+      "failure_percent": 0.0,
+      "rule": "source_version",
+      "severity": "Hard fail",
+      "why": "A reviewer must be able to identify the source snapshot"
+    },
+    {
+      "condition": "Stable GM ID with 20 hexadecimal characters and matching metadata ID",
+      "default_action": "Quarantine",
+      "evidence_ids": [],
+      "failure_count": 0,
+      "failure_percent": 0.0,
+      "rule": "valid_id",
+      "severity": "Hard fail",
+      "why": "IDs are used in review and lineage joins"
+    },
+    {
+      "condition": "ID occurs once in the input",
+      "default_action": "Quarantine",
+      "evidence_ids": [],
+      "failure_count": 0,
+      "failure_percent": 0.0,
+      "rule": "unique_id",
+      "severity": "Hard fail",
+      "why": "Repeated IDs make disposition and lineage ambiguous"
+    },
+    {
+      "condition": "Lowercase SHA-256 of the actual source snapshot",
+      "default_action": "Quarantine",
+      "evidence_ids": [],
+      "failure_count": 0,
+      "failure_percent": 0.0,
+      "rule": "source_hash",
+      "severity": "Hard fail",
+      "why": "Hash drift can invalidate evidence"
+    },
+    {
+      "condition": "ID, text and metadata match the regenerated allowlisted source span",
+      "default_action": "Quarantine",
+      "evidence_ids": [],
+      "failure_count": 0,
+      "failure_percent": 0.0,
+      "rule": "source_lineage",
+      "severity": "Hard fail",
+      "why": "A hash alone cannot show that the text came from the claimed section"
+    },
+    {
+      "condition": "At least 80 characters, no run of four spaces or newlines, and at least one word",
+      "default_action": "Further Review",
+      "evidence_ids": [],
+      "failure_count": 0,
+      "failure_percent": 0.0,
+      "rule": "short_or_noisy",
+      "severity": "Warning",
+      "why": "An 80-character screen catches brief headings and table artefacts for inspection. It is not a validity or semantic threshold."
+    },
+    {
+      "condition": "Current scope marker",
+      "default_action": "Further Review",
+      "evidence_ids": [
+        "real-current_context-010",
+        "real-current_context-011",
+        "real-current_context-012",
+        "real-current_context-013",
+        "real-current_context-014",
+        "real-current_context-015",
+        "real-current_context-016"
+      ],
+      "failure_count": 7,
+      "failure_percent": 43.75,
+      "rule": "current_context",
+      "severity": "Warning",
+      "why": "Historical engineering context needs an explicit reuse boundary"
+    }
+  ],
+  "warning_occurrences": 7
+}

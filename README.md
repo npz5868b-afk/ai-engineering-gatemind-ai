@@ -1,164 +1,95 @@
 # GateMind AI
-### Reliability-Aware Multimodal Smart-Lock Access Event Intelligence
 
-**UTM · AI Engineering · Topics 1–3 / Weeks 1–3**  
-**Project type:** FYP-aligned AI System / Application Development  
-**Stage:** Scoping and conceptual design — not a deployed or validated security product
+**A reliability-aware smart access system for secure facial authentication and entrance activity intelligence.**
 
-> **Research question:** Can reliability-aware multimodal sensor fusion classify smart-lock access events more robustly than fixed rules when inputs are missing or contradictory?
+Universiti Teknologi Malaysia · SAIA3113 AI Engineering · Topics 1–4
 
-## Topic 1 Lab — Part A / B / C
+GateMind studies a single entrance with two cameras. The lock-facing camera supports identity verification and presentation attack detection (PAD). The entrance-facing camera tracks people and raises reviewable activity alerts. The access controller independently enforces permission checks. Activity predictions have no authority to unlock the door.
 
-The lab is organized into three distinct activities. **Part A and Part B are group work; Part C is individual FYP scoping.** Each student's repository should still store the official deliverable files in `docs/`.
+[Current design](#current-design) · [Coursework deliverables](#coursework-deliverables) · [Data and evidence](#data-and-evidence) · [Reproduce the coursework](#reproduce-the-coursework)
 
-| Part | Activity | Who | Guide | Official deliverable | Status |
-|---|---|---|---|---|---|
-| **A** | Analyse an existing AI system | Group | [Part A guide](part-a/README.md) | [Observation sheet](docs/week1_observation_sheet.md) | Uploaded — complete |
-| **B** | Draw a conceptual AI system map | Group | [Part B guide](part-b/README.md) | [System map PNG](docs/week1_system_map.png) | Uploaded — complete |
-| **C** | Scope GateMind AI and set up GitHub | Individual | [Part C guide](part-c/README.md) | [Project scope](docs/week1_project_scope.md), root README and repository URL | Cited scope prepared |
+## Current design
 
-**Important:** Part A and B should analyze the **group's assigned AI system**, which may be ChatGPT, YouTube/Spotify, or Claude—not automatically GateMind AI. Part C uses GateMind AI as directed by the lecturer.
+![Planned GateMind architecture showing homeowner face enrollment and permission management, the separate PIN backup and face unlock paths, and Camera 2 alerts without unlock authority](docs/figures/gatemind_current_architecture.png)
 
-## Overview
-GateMind AI explores contextual access-event intelligence for a custom smart-lock prototype. Instead of treating a single successful PIN, fingerprint or camera output as the whole story, it combines authentication results with nearby motion and door-state observations to classify access events. Its **AI contribution is reliability-aware event classification**, not inventing a new face-recognition model.
-
-## Problem Statement
-Authentication and physical door activity provide different signals. Missing, noisy and conflicting observations complicate access-event interpretation. GateMind AI investigates whether multimodal fusion can reduce false alerts and improve classification while keeping decision latency measurable.
-
-## Evidence of the Problem
-
-- **Sensor reliability:** Non-intrusive smart-home sensors can produce missed or spurious events. ElHady and Provost (2018) review sensor failure detection and fault-tolerance challenges ([Sensors, 18(7), 1991](https://doi.org/10.3390/s18071991)).
-- **Activity interpretation under incomplete signals:** P and Plötz (2024) investigate sensor-based activity recognition in smart homes, including challenges related to noisy, sparse or missing observations ([Sensors, 24(12), 3944](https://doi.org/10.3390/s24123944)).
-
-These papers support the research motivation, but do **not** prove that GateMind AI has already solved these problems. Detailed evidence, boundaries and related work are documented in the [Week 1 project scope](docs/week1_project_scope.md).
-
-## Proposed System
-```text
-Door-side camera (pretrained face / optional spoof scores) ─┐
-Fingerprint + PIN authentication events ────────────────────┤
-PIR presence / dwell + door-contact state ──────────────────┤
-Optional vibration event ───────────────────────────────────┘
-                          │
-                 Timestamped event logs
-                          │
-              Feature + availability extraction
-                          │
-         ┌────────────────┼──────────────────┐
-         │                │                  │
-      Rule-based       XGBoost        Reliability-aware
-      baseline         fusion          fusion variant
-         └────────────────┼──────────────────┘
-                          │
-              Event class + confidence
-                          │
-             Review / alert / audit log
-```
-**Conceptual architecture only.** The separate [Part B group system map](docs/week1_system_map.png) analyzes ChatGPT, not GateMind AI.
-
-## Candidate Event Classes
-Authorized Entry · Visitor Knock · Repeated Failed Attempt · Suspicious Dwell · Tailgating Risk · Force Attempt
-
-These are proposed labels; their operational definitions and feasible sensor evidence must be validated before data collection.
-
-## Initial Related Work / Existing Approaches
-| Approach | Role | Limitation to test |
+| Research track | Objective and features | Project status |
 |---|---|---|
-| Rule-based access-event monitoring | Interpretable baseline | Brittle thresholds and conflicts |
-| [XGBoost (Chen & Guestrin, 2016)](https://doi.org/10.1145/2939672.2939785) | Feature-level fusion | Robustness under missing/noisy inputs |
-| [GRU (Cho et al., 2014)](https://arxiv.org/abs/1406.1078) | Optional sequence model | Data volume and latency |
+| **A · Face verification + PAD** | Camera 1 assesses face quality, verifies identity, and checks for presentation attacks. The access controller can authorize face-based unlocking only after identity, PAD, and independent permission all pass. PIN is a separate backup. | Development evidence exists. Independent face verification and target-camera PAD testing remain open. |
+| **B · Entrance activity intelligence** | Camera 2 detects and tracks people in a defined entrance zone. Temporal recognition produces a label, confidence, timestamp, and alert for review. The track studies observable behavior and alert quality. | Activity training and evaluation are on hold until the candidate labels, release and camera/session split can be verified. |
 
-Four smart-home/sensor studies, including a behavior-based authentication study and a sensor-fault survey, are catalogued in the [research evidence register](docs/week1_references_and_data_sources.md). XGBoost and GRU are **method references**, not smart-lock outcome studies.
+**Homeowner controls (PLANNED).** From the Homeowner App or a computer, the homeowner can use **Add User** to capture multiple face angles. FastAPI records the enrollment under Authorized User Profiles & Permissions. **Manage Permissions** updates existing permissions through FastAPI, and the Access Controller checks those permissions at authentication time. **Review Alerts** uses the separate alerts and status interface. A physical PIN keypad sends its own backup authentication input to the Access Controller.
 
-### Smart-home studies and research evidence
+**Technology stack.** Coursework runs in Python and Jupyter/Colab, with pandas, Pandera and Matplotlib. The planned system uses a local inference computer, FastAPI, homeowner and admin interfaces, an ESP32, a PIN keypad, an electronic or magnetic lock, and optional PIR and door-contact inputs. Hardware and service integration remain pending.
 
-- [Amraoui & Zouari (2022)](https://doi.org/10.1007/s10207-021-00571-6) — behavior-based smart-home authentication
-- [ElHady & Provost (2018)](https://doi.org/10.3390/s18071991) — systematic survey of sensor failures
-- [P & Plötz (2024)](https://doi.org/10.3390/s24123944) — graph-guided activity recognition with sensor robustness
-- [Cook et al. (2013)](https://doi.org/10.1109/MC.2012.328) — CASAS smart-home sensor platform
+The frozen baseline excludes fingerprint, RFID/NFC, whole-house surveillance, automatic door movement and criminal-intent classification. Fixed rules and XGBoost are comparison approaches. The earlier Topic 1 and Topic 2 submissions record a historical multimodal event-fusion design. [Current scope and requirements crosswalk](docs/GATEMIND_SCOPE_CURRENT.md)
 
-See [Part C scope](docs/week1_project_scope.md) for citations, the precise research gap and study limitations.
+## Coursework deliverables
 
-## Engineering Gap
-Investigate reliable access-event classification under **missing or conflicting sensor signals**, using reproducible baselines and measurable failure scenarios. Novelty claims are provisional until a literature review is completed.
-
-## Objectives
-- **O1 — Design:** Integrate face-camera AI outputs, fingerprint/PIN logs, PIR and door-contact events into a consistent event pipeline.
-- **O2 — Develop:** Compare rules, XGBoost fusion and reliability-aware fusion; optionally add a temporal GRU.
-- **O3 — Evaluate:** Measure per-class F1, false-alarm rate, decision latency, drop-one-sensor ablation and conflict resolution.
-
-## Target Users
-Smart-home residents and prototype security-system evaluators.
-
-## Data Sources and Evidence
-
-**Public ambient-event datasets (for sensor-pipeline and robustness feasibility, not complete security-event training):**
-- [CASAS Smart Home: Aruba, Cairo, Milan, Tulum](https://doi.org/10.5281/zenodo.17180309) — PIR and door-event data.
-- [Smart Home Environment Data Across Four European Countries](https://doi.org/10.5281/zenodo.14243471) — real household PIR and door contacts.
-- [eSense PIR Smart Home](https://doi.org/10.5281/zenodo.10223646) — PIR transitions and dataset documentation.
-
-**Public documents for engineering requirements/data interpretation:**
-- [NIST SP 800-63B-4](https://doi.org/10.6028/NIST.SP.800-63B-4) — digital authentication guidance.
-- [NIST IR 8259A](https://doi.org/10.6028/NIST.IR.8259A) — IoT device cybersecurity baseline.
-- [eSense documentation](https://zenodo.org/records/10223646) — sensor-event schema/collection reference.
-
-**Full provenance & academic references:** [Research sources and dataset register](docs/week1_references_and_data_sources.md) and [Data README](data/README.md).
-
-> **Data-source clarification:** Following the lecturer's instruction to continue the FYP, this sensor-based project uses public documents for requirements and data interpretation, public datasets for ambient-event feasibility, and consented prototype logs for the final security-event labels. The public datasets do not contain complete PIN/fingerprint/face-security labels.
-
-## Responsible AI and Safety
-Privacy-first collection, informed consent, minimal biometric retention, uncertainty-aware alerts and explicit missing-sensor testing. Experimental AI event labels must **not** override the lock's safe credential-based authorization logic.
-
-## Repository Structure
-```text
-part-a/      Part A guide (group analysis)
-part-b/      Part B guide (group system map)
-part-c/      Part C guide (individual FYP scope)
-docs/        Week 1–3 deliverables and research evidence
-data/        Dataset provenance, prepared outputs and pipeline manifests
-src/         Implementation
-notebooks/   Colab notebooks and experiments
-evaluation/  Metrics, ablations, reports
-prompts/     Prompt artifacts, if used
-```
-
-## Weekly Progress
-| Week | Focus | Deliverable | Status |
-|---|---|---|---|
-| W1 | Existing AI system analysis, system map and individual FYP scoping | Observation sheet, system map, project scope, README | Prepared; course portal submission pending |
-| W2 | Refine application scope, requirements, evaluation and V1 architecture | Requirements, evaluation criteria, ADR, editable architecture | Prepared; portal submission pending |
-| W3 | Time-series ingestion, preparation, validation and provenance | Colab notebook, inventory, diagram, decisions, prepared CSV and manifests | Colab execution verified; GitHub artifacts committed |
-
-## Week 2 — Topic 2 Lab
-
-This week's individual FYP-based specification builds on the [Week 1 GateMind project scope](docs/week1_project_scope.md). Proposed requirements and numerical thresholds are **not yet tested or achieved**.
-
-| Part | Scope | Document |
+| Topic | Status | Deliverables |
 |---|---|---|
-| **A** | Project framing; application scope; functional, non-functional, and Responsible AI requirements | [Requirements Specification](docs/week2_requirements.md) |
-| **B** | Test criteria; measurement methods; metrics and target thresholds linked to objectives | [Evaluation Criteria](docs/week2_evaluation_criteria.md) |
-| **C** | Requirements-driven V1 architecture, architecture decision records and traceability | [V1 PNG Diagram](docs/week2_architecture_v1.png) · [Decisions & Traceability](docs/week2_architecture_decisions.md) · [Editable Draw.io](docs/week2_architecture_v1.drawio) |
+| **1 · Project framing** | Historical coursework preserved | [Observation sheet](docs/week1_observation_sheet.md) · [System map PNG](docs/week1_system_map.png) · [Editable map](docs/week1_system_map.drawio) · [GateMind project scope](docs/week1_project_scope.md) · [References and data sources](docs/week1_references_and_data_sources.md) · [Part A](part-a/README.md), [Part B](part-b/README.md), [Part C](part-c/README.md) |
+| **2 · Requirements and architecture** | Historical V1 design and evaluation criteria preserved | [Requirements](docs/week2_requirements.md) · [Evaluation criteria](docs/week2_evaluation_criteria.md) · [Submitted architecture PNG](docs/week2_architecture_v1.png) · [Editable architecture](docs/week2_architecture_v1.drawio) · [Decisions and traceability](docs/week2_architecture_decisions.md) |
+| **3 · Original Pathway F** | Historical time-series pipeline with saved outputs | [Notebook](notebooks/week3_pipeline.ipynb) · [Inventory](docs/week3_data_inventory.md) · [Pipeline diagram](docs/week3_pipeline_diagram.png) · [Decisions](docs/week3_pipeline_decisions.md) · [Part B output](data/processed/prepared_timeseries.csv) and [lineage](data/week3_manifest.json) · [Part C output](data/pipeline_v1/timeseries/prepared_timeseries.csv) and [run manifest](data/pipeline_v1/timeseries/pipeline_manifest.json) |
+| **3 · Supplementary Pathway A** | Colab-verified document corpus for Topic 4 | [Notebook](notebooks/week3_corpus_handoff.ipynb) · [Handoff guide](docs/week3_corpus_handoff.md) · [JSONL](data/prepared_chunks.jsonl) · [PKL](data/chunks.pkl) · [Corpus manifest](data/week3_corpus_manifest.json) |
+| **4 · Quality and responsible data** | Seven official deliverables verified locally and in the saved Colab run | [Notebook](notebooks/week4_quality.ipynb) · [Validation CSV](docs/week4_validation_failures.csv) · [Duplicate review CSV](docs/week4_duplicate_review.csv) · [Coverage figure](docs/week4_coverage_by_source.png) · [Eight-section report](docs/week4_data_quality_report.md) · [Clean JSONL](data/prepared_chunks_clean.jsonl) · [Clean PKL](data/chunks_clean.pkl) |
 
-**Week 2 deliverables:** All four prescribed files are committed under `docs/`. The requirements contain **proposed, not achieved** evaluation targets. Submit this repository URL through the course portal when instructed.
+<details>
+<summary>View the original Topic 1–3 figures</summary>
 
-## Week 3 — Topic 3 Lab: Data Engineering
+### Topic 1 · Group system map
 
-**Selected pathway:** F — Time-series (course-provided synthetic `energy_readings_demo.csv`). This is a data-engineering practice example, **not** a trained GateMind smart-lock event classifier. The Google Colab notebook includes saved outputs from all eight code cells, including `REPEATABILITY: PASS` and `PROVENANCE: PASS`.
+The group mapped its assigned system, ChatGPT, and labelled observed behavior and conceptual assumptions.
 
-| Lab part | Evidence | Link |
-|---|---|---|
-| **A — Start with the Data** | Source identity, data-needs traceability and inspection of two representative subsets | [Data Inventory](docs/week3_data_inventory.md) |
-| **B — Prepare the Data** | Timestamp parsing and stable sorting, missingness preservation, validated CSV and lineage | [Prepared CSV](data/processed/prepared_timeseries.csv) · [Lineage manifest](data/week3_manifest.json) |
-| **C — Executable V1 Pipeline** | Executed notebook, diagram, architecture/stage decisions, repeatability and run outputs | [Notebook](notebooks/week3_pipeline.ipynb) · [Diagram](docs/week3_pipeline_diagram.png) · [Decisions](docs/week3_pipeline_decisions.md) · [Run manifest](data/pipeline_v1/timeseries/pipeline_manifest.json) · [Run output](data/pipeline_v1/timeseries/prepared_timeseries.csv) |
+![Submitted Topic 1 conceptual system map of ChatGPT](docs/week1_system_map.png)
 
-**Execution provenance:** The notebook was genuinely run in Colab. The separately committed prepared CSV and JSON manifests are samples produced by an equivalent earlier local execution with the same source/output fingerprints; they are not represented as downloads from the Colab runtime. No model or physical smart-lock performance is claimed.
+### Topic 2 · Submitted GateMind V1 architecture
 
-## Week 1 Submission Files
+This historical figure traces the earlier multimodal design to the Topic 2 requirements.
 
-- **Part A:** [Observation Sheet](docs/week1_observation_sheet.md)
-- **Part B:** [Conceptual AI System Map (PNG)](docs/week1_system_map.png) · [Editable Draw.io file](docs/week1_system_map.drawio) · [Optional engineering notes](docs/week1_system_map_notes.md)
-- **Part C:** [Individual Project Scope](docs/week1_project_scope.md) · [Research sources](docs/week1_references_and_data_sources.md)
+![Submitted Topic 2 GateMind V1 conceptual architecture](docs/week2_architecture_v1.png)
 
-**Course portal submission:** Use the URL of this repository. The submission itself must be completed in the course portal.
+### Topic 3 · Original Pathway F pipeline
 
-## Repository Hygiene
-Never commit passwords, API keys, private biometric records, personal data or restricted/copyrighted documents. This repository is an engineering record, not proof of a production-ready lock.
+The time-series exercise uses synthetic energy readings to demonstrate preparation, checks and lineage.
+
+![Submitted Topic 3 Pathway F time-series data pipeline](docs/week3_pipeline_diagram.png)
+
+</details>
+
+## Data and evidence
+
+**Pipeline.** Topic 3 Pathway F preserves the original time-series exercise. The supplementary Pathway A selects project-authored Markdown with source lineage, compares chunking methods, and exports matching JSONL and PKL. Topic 4 checks provenance, validates and profiles the records, reviews flagged cases, checks exact duplicates, and exports the cleaned pair.
+
+| Topic 4 check | Verified result |
+|---|---:|
+| Prepared records | 16 |
+| Reviewed records retained | 16 |
+| Historical-context warnings reviewed | 7 |
+| Hard failures | 0 |
+| Exact text duplicate groups | 0 |
+
+The warnings identify historical context. All flagged records received a documented Retain decision. Exact duplicates use hashes of whitespace-normalized text. The chart shows document coverage by source. [Quality summary](docs/week4_quality_summary.json) · [Review decisions](docs/week4_review_decisions.json) · [Data provenance](data/README.md)
+
+![Bar chart of the 16 reviewed document chunks from four source documents](docs/week4_coverage_by_source.png)
+
+### Research evidence and limits
+
+| Research data | Verified evidence and limit |
+|---|---|
+| **CelebA-Spoof PAD** | The audit documents exact JPEG overlap and label conflicts in development data. Independent target-camera evaluation and deployment claims remain on hold. |
+| **DigiFace-1M P1** | The audit verifies disjoint synthetic identity splits. Independent resident testing remains unverified. |
+| **MEVA candidate** | Entrance fit, the relevant release, audited labels and camera/session isolation need evidence before training or evaluation. |
+
+The document checks establish an auditable coursework handoff. Hardware integration, biometric model accuracy and field readiness need separate verification. [Aggregate visual-data evidence and source references](docs/week4_visual_evidence.json) · [Quality gates](docs/week4_data_quality_report.md#8-topic-4-quality-gate-decision)
+
+## Reproduce the coursework
+
+1. Use Python 3.10+ and install the pinned dependencies with `python -m pip install -r requirements-week4.txt`.
+2. Run the supplementary Topic 3 notebook, then the Topic 4 notebook. In local Jupyter, skip the first Colab-only upload cell in each notebook. In Colab, provide the full coursework layout as described in the handoff guide.
+3. From the repository root, run `python -m unittest discover -s tests -v`. Use the saved Colab outputs and quality summary to compare the results.
+
+[Colab setup and data contract](docs/week3_corpus_handoff.md#google-colab) · [Corpus builder](src/coursework_corpus.py) · [Quality checks](src/coursework_quality.py) · [Visual evidence builder](src/coursework_visual_evidence.py) · [Regression tests](tests/test_week3_week4_handoff.py)
+
+## Data stewardship
+
+Keep raw faces, videos, embeddings, credentials and restricted sample-level records in approved storage. Use the JSONL for inspection and load the bundled PKL only from a trusted coursework checkout. Confirm public redistribution permission for excerpts and audit material before release. The saved Colab upload widgets retain Google’s copyright notice. [Google Colab Apache 2.0 license](docs/third_party/google-colab-apache-2.0.txt)

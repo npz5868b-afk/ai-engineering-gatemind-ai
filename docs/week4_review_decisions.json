@@ -1,0 +1,105 @@
+{
+  "manual_sample": [
+    {
+      "chunk_id": "GM-d0313c4e374d72c76fa1",
+      "dimension": "Accuracy",
+      "observation": "The source documents six synthetic time-series rows, including one missing reading. This is usable as processing evidence. Treating the record as a current sensor-data finding would misstate its scope."
+    },
+    {
+      "chunk_id": "GM-d1d34e5d2fe03d0fe11d",
+      "dimension": "Completeness",
+      "observation": "The continued Markdown table has two usable control rows but no standalone column headings. The preceding chunk and source section supplied the missing context."
+    },
+    {
+      "chunk_id": "GM-a43fa8669ba790c74a70",
+      "dimension": "Consistency",
+      "observation": "The opening rows include the table header and describe timestamp and missing-data failures. A validator can detect the markup but cannot establish the original meaning of the columns without the section."
+    },
+    {
+      "chunk_id": "GM-884c33262e3e9c5f6812",
+      "dimension": "Completeness",
+      "observation": "This passage begins with a continuation of a sentence from the preceding chunk. The source section makes it interpretable. This is a genuine stand-alone readability limitation."
+    },
+    {
+      "chunk_id": "GM-e9b8521001b651b9b267",
+      "dimension": "Timeliness",
+      "observation": "The current crosswalk explicitly marks the old thresholds as provisional. A version check alone cannot establish which historical ideas remain applicable."
+    },
+    {
+      "chunk_id": "GM-6f4c5b9ebc1f8ef119b2",
+      "dimension": "Accuracy",
+      "observation": "The numbered protocol calls for participant or session grouping and reporting uncertainty. These are planned evaluation practices. The text records no completed evaluation."
+    },
+    {
+      "chunk_id": "GM-a7596a0883fc91a9288d",
+      "dimension": "Accuracy",
+      "observation": "Subject-disjoint splits and frozen operating points are requirements for evaluation. There are no performance figures in this passage."
+    },
+    {
+      "chunk_id": "GM-82206449ee67bc6b39f7",
+      "dimension": "Completeness",
+      "observation": "The historical review explicitly separates ambient research data and the lock release branch. Its final sentence continues in the next span. The full source section confirms that the named model options were undecided at the time."
+    },
+    {
+      "chunk_id": "GM-8d49dde9b99e1f44ce5a",
+      "dimension": "Consistency",
+      "observation": "The passage begins at a complete list item. It describes historical fusion comparisons and preserving uncertainty coverage."
+    },
+    {
+      "chunk_id": "GM-4de974daa9e711a50e9b",
+      "dimension": "Timeliness",
+      "observation": "This passage specifies data minimisation and consent review for current work. It contains policy intentions rather than proof that a participant has consented."
+    }
+  ],
+  "triage": [
+    {
+      "chunk_id": "GM-6f4c5b9ebc1f8ef119b2",
+      "decision": "Retain",
+      "evidence": "docs/week2_requirements.md#proposed-test-protocol-and-boundary-conditions",
+      "reason": "Historical protocol. Grouped split and uncertainty practices carry forward with current track-specific labels.",
+      "rule": "current_context"
+    },
+    {
+      "chunk_id": "GM-8d49dde9b99e1f44ce5a",
+      "decision": "Retain",
+      "evidence": "docs/week2_requirements.md#proposed-test-protocol-and-boundary-conditions",
+      "reason": "Historical baseline comparison. Retain for provenance and use equivalent test cohorts in future track evaluations.",
+      "rule": "current_context"
+    },
+    {
+      "chunk_id": "GM-82206449ee67bc6b39f7",
+      "decision": "Retain",
+      "evidence": "docs/week2_architecture_decisions.md#review-of-the-v1-design",
+      "reason": "Historical architecture with superseded scope. Current system decisions reside in GATEMIND_SCOPE_CURRENT.md.",
+      "rule": "current_context"
+    },
+    {
+      "chunk_id": "GM-884c33262e3e9c5f6812",
+      "decision": "Retain",
+      "evidence": "docs/week2_architecture_decisions.md#review-of-the-v1-design",
+      "reason": "Continuation fragment and historical prototype architecture. Open the indexed source section with its preceding span when quoting.",
+      "rule": "current_context"
+    },
+    {
+      "chunk_id": "GM-a43fa8669ba790c74a70",
+      "decision": "Retain",
+      "evidence": "docs/week3_pipeline_decisions.md#failure-points-and-controls",
+      "reason": "Historical table includes the column meanings and two processing controls. Interpret it together with its continuation.",
+      "rule": "current_context"
+    },
+    {
+      "chunk_id": "GM-d1d34e5d2fe03d0fe11d",
+      "decision": "Retain",
+      "evidence": "docs/week3_pipeline_decisions.md#failure-points-and-controls",
+      "reason": "Continuation without repeated headings. Source section and preceding record identify the columns. Retain for the historical data pipeline only.",
+      "rule": "current_context"
+    },
+    {
+      "chunk_id": "GM-d0313c4e374d72c76fa1",
+      "decision": "Retain",
+      "evidence": "docs/week3_pipeline_decisions.md#preparation-and-colab-execution-verification",
+      "reason": "Valid historical synthetic practice summary. No claims about current image, video or hardware readiness.",
+      "rule": "current_context"
+    }
+  ]
+}

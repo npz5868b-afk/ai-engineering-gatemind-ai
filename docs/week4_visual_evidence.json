@@ -1,0 +1,251 @@
+{
+  "celebA_spoof": {
+    "cross_split_exact_label_disagreements": 0,
+    "exported_jpeg_exact_validation_matches": 147,
+    "independent_test": "N.V. PAD004/005/006/007A have no official test evaluation. No target-camera independent protocol verified.",
+    "near_candidate_examples_available": 300,
+    "near_dhash_candidate_count_reported": 1916,
+    "near_dhash_hamming_max": 3,
+    "near_examples_after_exact_exclusion": 274,
+    "official_metadata": {
+      "test": {
+        "bad_labels": 0,
+        "bad_paths": 0,
+        "entries": 67170,
+        "label_directory_mismatches": 0,
+        "live": 19923,
+        "missing_images": 0,
+        "spoof": 47247,
+        "spoof_type_counts": {
+          "0": 19923,
+          "1": 3600,
+          "10": 3610,
+          "2": 5421,
+          "3": 6083,
+          "4": 4287,
+          "5": 6097,
+          "6": 3530,
+          "7": 6477,
+          "8": 3659,
+          "9": 4483
+        }
+      },
+      "train": {
+        "bad_labels": 0,
+        "bad_paths": 0,
+        "entries": 494405,
+        "label_directory_mismatches": 2022,
+        "live": 164484,
+        "missing_images": 0,
+        "spoof": 329921,
+        "spoof_type_counts": {
+          "0": 162462,
+          "1": 35547,
+          "10": 40616,
+          "2": 31221,
+          "3": 31776,
+          "4": 33647,
+          "5": 30167,
+          "6": 33285,
+          "7": 31072,
+          "8": 33085,
+          "9": 31527
+        }
+      }
+    },
+    "original_shared_identity_folders": 3,
+    "pad003a_decoded_smoke_cases": {
+      "test": 2,
+      "train": 2,
+      "val": 2
+    },
+    "pad004_export_rows": {
+      "train": 443101,
+      "val": 51088
+    },
+    "pad004_train_val_identity_folder_overlap": 0,
+    "pad005_paths_and_decode": {
+      "images_scanned": 494189,
+      "missing_paths_count": {
+        "train": 0,
+        "val": 0
+      },
+      "unreadable_or_undecodable_jpeg_count": 0
+    },
+    "pad006_edge_crossing_warnings": 10780,
+    "pad006_exclusions": {
+      "train": 1,
+      "val": 0
+    },
+    "pad006_usable_roi": {
+      "train": 443100,
+      "val": 51088
+    },
+    "pad007a_after_exact_exclusion": 50941,
+    "pad007a_clean_label_conflicts": 166,
+    "pad007a_matched_validation": 51088,
+    "working_protocol": {
+      "excluded_train": {
+        "folder_label_conflicts": 0,
+        "id_folders": 3,
+        "json_live_0": 59,
+        "json_spoof_1": 157,
+        "rows": 216
+      },
+      "test": {
+        "folder_label_conflicts": 0,
+        "id_folders": 1004,
+        "json_live_0": 19923,
+        "json_spoof_1": 47247,
+        "rows": 67170
+      },
+      "train": {
+        "folder_label_conflicts": 1855,
+        "id_folders": 7348,
+        "json_live_0": 145704,
+        "json_spoof_1": 297397,
+        "rows": 443101
+      },
+      "val": {
+        "folder_label_conflicts": 167,
+        "id_folders": 841,
+        "json_live_0": 16699,
+        "json_spoof_1": 34389,
+        "rows": 51088
+      }
+    }
+  },
+  "digiface_p1": {
+    "independent_test": "N.V. P1 has a synthetic test partition. FR-008B documents validation only. Independent consented resident evaluation was not verified.",
+    "manifest_splits": {
+      "test": {
+        "identities": 100,
+        "images": 7200,
+        "images_per_identity_max": 72,
+        "images_per_identity_min": 72
+      },
+      "train": {
+        "identities": 1800,
+        "images": 129600,
+        "images_per_identity_max": 72,
+        "images_per_identity_min": 72
+      },
+      "val": {
+        "identities": 100,
+        "images": 7200,
+        "images_per_identity_max": 72,
+        "images_per_identity_min": 72
+      }
+    },
+    "source_archive_sha256_from_fr002": "29c5347f2287637c646eee7a760cbc392763ecd804e7bb5a9ba6d557fa94f9b3",
+    "synthetic_identity_overlap": {
+      "train_test": 0,
+      "train_val": 0,
+      "val_test": 0
+    },
+    "totals": {
+      "identities": 2000,
+      "images": 144000
+    }
+  },
+  "meva": {
+    "gate": "HOLD",
+    "local_status": "N.V. No GateMind MEVA release inventory, label review or split manifest located in the inspected project and dataset roots.",
+    "publisher": "https://mevadata.org/",
+    "release_notes": "https://mevadata.org/resources/README-meva-kf1-data.html"
+  },
+  "schema_version": 1,
+  "scope": "Coursework-safe aggregate. Existing research coverage and manifest checks. No rerun of raw media or model inference.",
+  "sources": {
+    "FR-002": {
+      "path_relative_to_fyp_root": "research/face_recognition/manifests/digiface_p1_fr002_audit.json",
+      "reported_run_date": null,
+      "sha256": "3b60845370c27483d77face4506ac14bd9a0d4db07ae3e15f4f953a87c5b4f4a",
+      "version": "FR-002 / DigiFace-1M P1"
+    },
+    "FR-002-TEST": {
+      "path_relative_to_fyp_root": "research/face_recognition/manifests/digiface_p1_test.csv",
+      "sha256": "0265901a893d6fe1884d86aad051e11b86a98461acefd503922ae83eae2fa1c7",
+      "version": "FR-002 P1 test"
+    },
+    "FR-002-TRAIN": {
+      "path_relative_to_fyp_root": "research/face_recognition/manifests/digiface_p1_train.csv",
+      "sha256": "288cc674cc02c524a7d853f8b4f5b72fd88a6cdc6bfdbb8188216e82416168ab",
+      "version": "FR-002 P1 train"
+    },
+    "FR-002-VAL": {
+      "path_relative_to_fyp_root": "research/face_recognition/manifests/digiface_p1_val.csv",
+      "sha256": "d2d832746a6f7dbcd0e7d16e8a6b7efeb77c39e00fb93a0b3aebb0236c70cec6",
+      "version": "FR-002 P1 val"
+    },
+    "FR-008B": {
+      "path_relative_to_fyp_root": "research/face_recognition/hpc/FR_HPC001/FR008B_final_review.md",
+      "sha256": "0406f4cf462948693159fda5fc8b46fed0b76c0d6a61b9f7e0813d4a7f2732b3",
+      "version": "FR-008B final evidence review"
+    },
+    "PAD-002E": {
+      "path_relative_to_fyp_root": "research/pad/dataset_audits/celebA_spoof_PAD-002E_audit.json",
+      "reported_run_date": "2026-11-22T03:16:55.970282+00:00",
+      "sha256": "ceb7ab5182fd85ee88e4b4fc5e8f02524ba79ec30987c3cc10876e75581474e9",
+      "version": "PAD-002E"
+    },
+    "PAD-002E-DIAG": {
+      "path_relative_to_fyp_root": "research/pad/dataset_audits/celebA_spoof_PAD-002E_diagnosis.json",
+      "reported_run_date": "2026-11-22T03:26:37.291669+00:00",
+      "sha256": "e7d3853f4c06aff9d548b4a163795f5fe9f7b5b91ab6be701679d75fa5e197cd",
+      "version": "PAD-002E diagnosis"
+    },
+    "PAD-002F": {
+      "path_relative_to_fyp_root": "research/pad/manifests/CelebA_Spoof_PAD-002F_manifest_summary.json",
+      "reported_run_date": "2026-11-22T03:38:35.771662+00:00",
+      "sha256": "a2592fcf6341983fb21759e6cef80b282abb1af2594d185ec053f20fbc808f79",
+      "version": "PAD-002F"
+    },
+    "PAD-003A": {
+      "path_relative_to_fyp_root": "research/pad/dataset_audits/CelebA_Spoof_PAD-003A_smoke.json",
+      "reported_run_date": "2026-11-22T03:42:56.282008+00:00",
+      "sha256": "42beddd485475ca6e79df7012b44fdfd72931d8e644bf737e212defd8be8c875",
+      "version": "PAD-003A smoke"
+    },
+    "PAD-004": {
+      "path_relative_to_fyp_root": "research/pad/PAD004/pad004_export_report.json",
+      "reported_run_date": "2026-11-22T05:18:09.600087+00:00",
+      "sha256": "e9ba770614e62f23da3b5680046807f43a753cb8d21e9955cb000b1abc2b68a8",
+      "version": "PAD-004 full frame"
+    },
+    "PAD-005": {
+      "path_relative_to_fyp_root": "research/pad/PAD005/pad005_audit_report.json",
+      "reported_run_date": "2026-11-22T15:36:47.679952+00:00",
+      "sha256": "8f8028de992f395881db6240e794175179f9b87f705f027e55e50cfcf1daae3f",
+      "version": "PAD-005 full scan"
+    },
+    "PAD-005-EXACT": {
+      "path_relative_to_fyp_root": "research/pad/PAD005/exact_cross_split_examples.csv",
+      "sha256": "fb6708c4b03e2456c6eeaf0003ae5012278a32f7c4ecc2b101f2da6d054c525f",
+      "version": "PAD-005 saved exact pairs"
+    },
+    "PAD-005-NEAR": {
+      "path_relative_to_fyp_root": "research/pad/PAD005/dhash_near_cross_split_examples.csv",
+      "sha256": "309ef421a14194d1d6271f179f4365d33c8e67eb8d5d376f9768f6109e26d123",
+      "version": "PAD-005 capped near candidates"
+    },
+    "PAD-006": {
+      "path_relative_to_fyp_root": "research/pad/PAD006/roi_metadata/pad006_roi_report.json",
+      "reported_run_date": "2026-11-23T06:34:24.321626+00:00",
+      "sha256": "4f30f4976b8190a6a39becbb7033afa8dd245ab4c60222a5f23a42179ba5ec9a",
+      "version": "PAD-006 corrected ROI report"
+    },
+    "PAD-007A": {
+      "path_relative_to_fyp_root": "research/pad/PAD007A/pad007a_preflight_local.json",
+      "reported_run_date": null,
+      "sha256": "3417a785dd31cd039bfd75bbe496a7cfe323a22382ce18d2367d369b2fd36efd",
+      "version": "PAD-007A local preflight"
+    },
+    "PAD-007A-REVIEW": {
+      "path_relative_to_fyp_root": "research/pad/PAD008/pad007a_evidence_audit.json",
+      "reported_run_date": null,
+      "sha256": "7a59b79ad25403c71b51cd29abe2114730798668ffa2c9559f241594696d6d0f",
+      "version": "PAD-008 review of PAD-007A"
+    }
+  }
+}
