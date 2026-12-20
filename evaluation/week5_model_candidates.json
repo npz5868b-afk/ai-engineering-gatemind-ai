@@ -1,0 +1,67 @@
+{
+  "date_checked": "2026-12-20",
+  "decision_stage": "coursework-only local model selection",
+  "candidates": {
+    "mobile23": {
+      "model": "PAD008 dual-branch MobileNetV3-Small",
+      "epoch": 23,
+      "sha256": "0aa957c78e23044f0ef26883172dd1127c2f903e9e968bcee2dbf009078a993e",
+      "checkpoint": "research/pad/PAD008/best.pt",
+      "evidence": "E4",
+      "license": "Local research access only under CelebA-Spoof conditions",
+      "checkpoint_bytes": 12402937
+    },
+    "frozen15": {
+      "model": "PAD010D frozen FS-VFM ViT-B/16",
+      "arm": "frozen",
+      "epoch": 15,
+      "sha256": "674a384d94baf0dc98bd2e21bb49bd74d6c2c4b52fca27eba4d22a7b56d29fa4",
+      "checkpoint": "research/pad/PAD010/PAD010D_FINAL/PAD010D_final_evidence_verified/run/frozen/epochs/e0015/parameters.pt",
+      "marker_sha256": "78f5c3e35cdf91b727c7394c90e4b3c3d5b2331aeedfeca1cd304b7007fe1536",
+      "binding_sha256": "98653c11b8b0e44e83edc3c88170183fdd2c1310ccecf1d82849f86310ebe714",
+      "evidence": "E5",
+      "license": "FS-VFM CC BY-NC 4.0 plus dataset restrictions",
+      "checkpoint_bytes": 28741
+    },
+    "partial16": {
+      "model": "PAD010D partial FS-VFM ViT-B/16",
+      "arm": "partial",
+      "epoch": 16,
+      "sha256": "35a243148c001692048964163076be7d05ada325f27d135dc6024db89952e30e",
+      "checkpoint": "research/pad/PAD010/PAD010D_FINAL/PAD010D_final_evidence_verified/run/partial/epochs/e0016/parameters.pt",
+      "marker_sha256": "d2e6b7a01f91b489fea425ef7f776fcdc427f72c7493df3e82cbf381e09c7e0b",
+      "binding_sha256": "14f51dcb80fe98523cb3dcb5d4ecc6df4fac37c779b72b8182450f85c0b70b65",
+      "evidence": "E5",
+      "license": "FS-VFM CC BY-NC 4.0 plus dataset restrictions",
+      "checkpoint_bytes": 85116957
+    }
+  },
+  "mobile": {
+    "trainer": "research/pad/PAD008/pad008_train.py",
+    "files": {
+      "research/pad/PAD008/pad008_train.py": "9bc13d8ebb9d50c9c009ea6f88b6311899b5ddfc11f5821ac13f244ebe94420f"
+    }
+  },
+  "fs_vfm": {
+    "archive": "research/pad/PAD010/PAD010D_FINAL/PAD010D_final_evidence_verified",
+    "foundation_name": "fsvfm_vitb16_vggface2_600e_online.pth",
+    "foundation_sha256": "c54a24f67cff0686ce06d25c729e647b50e8707a35e6774b7a95a2e026d0ef4b",
+    "model_revision": "59f7b50a1865d53b0cc1c80ec620022c39b11c9a",
+    "source_commit": "b84aafa2507c30bb4986564de8262969647e450c",
+    "license": "CC-BY-NC-4.0",
+    "files": {
+      "research/pad/PAD010/PAD010D_FINAL/PAD010D_final_evidence_verified/source/original/experiment.json": "1b12d29eab85c56e37b030e1827594f404f72ac4772fea2c13c67201aae74587",
+      "research/pad/PAD010/PAD010D_FINAL/PAD010D_final_evidence_verified/source/original/checkpoint_lock.json": "cda24c258b2234b2e574c97c07b0bbf91c8dd71b29c554f9071524469137648d",
+      "research/pad/PAD010/PAD010D_FINAL/PAD010D_final_evidence_verified/source/original/pad010a_model.py": "c5ba14534b15dbd163f42cba8f4c7219adffb1d14a1c9cc336dff6aaf2abaf00",
+      "research/pad/PAD010/PAD010D_FINAL/PAD010D_final_evidence_verified/source/original/pad010d_core.py": "c18f484a45a7e31d784f779ae44b38ab4a839058a9d8ef330a3ae33b19003b3b",
+      "research/pad/PAD010/PAD010D_FINAL/PAD010D_final_evidence_verified/run/scaler.npz": "9413abd8984563b4fc055be1108d7cbaa0fa109baa86fd557e7f5df4032b0dfd"
+    }
+  },
+  "official_sources": {
+    "E1": "https://openaccess.thecvf.com/content_ICCV_2019/html/Howard_Searching_for_MobileNetV3_ICCV_2019_paper.html",
+    "E2": "https://fsfm-3c.github.io/fsvfm.html",
+    "E3": "https://mmlab.ie.cuhk.edu.hk/projects/CelebA/CelebA_Spoof.html",
+    "E7": "https://www.idiap.ch/en/dataset/replay-attack",
+    "E8": "https://huggingface.co/datasets/AxonData/face-anti-spoofing-dataset"
+  }
+}

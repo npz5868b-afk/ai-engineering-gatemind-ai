@@ -1,0 +1,94 @@
+{
+  "command": "python src/week5_verify_figures.py",
+  "generator_cli_equivalent": "python src/week5_pad_figures.py --mini-summary evaluation/week5_evaluation_summary.json --output docs/figures/week5/mini_evaluation.png",
+  "executed_at_utc": "2026-12-20T11:40:53.722948+00:00",
+  "status": "PASS",
+  "python": "3.14.4",
+  "matplotlib": "3.10.8",
+  "inputs": {
+    "evaluation/week5_evaluation_results.csv": "4681d2d6ba6dd67308ddd1f18c25cbb582521cc893e59c902d9c3c2fd0b29a4c",
+    "evaluation/week5_evaluation_summary.json": "0b8dda336a858542c645c61277b1a3055c57645830da37f151576ce550c8c4ce",
+    "src/week5_pad_figures.py": "18fce41e75902c897e114fbf8b27cf8097f7d9521e231bae3ff43d63f4c089e8",
+    "src/week5_verify_figures.py": "310df01c782391f058018c045c285cd56404c49eb608dc76d607d204cd7dae1e"
+  },
+  "outputs": {
+    "docs/figures/week5/category_performance.png": "2f4af1e60278c69f7b8a79795f2fb4b54622dd33dc31cfb858ba950cf562b6a8",
+    "docs/figures/week5/error_rates.png": "8c9528a244236268f8af4ae6b9fd2d3ffbe76dcc01e3d3b2603e97604515e5cb",
+    "docs/figures/week5/inference_latency.png": "c7fcd39d21f5f6acb77c12a46fea7a4c5ab320d959886d01af214f4291c3531d",
+    "docs/figures/week5/mini_evaluation.png": "7c351b7b4b1225b75315d6dc39440a1487b3cce0204fedc118d5340a53397cb6",
+    "docs/figures/week5/model_comparison.png": "08583b9f6f0e7ef40dbfca78a1cce424cc5a54ae371b4995d93bf5142f1f75b4"
+  },
+  "plotted_bar_heights": {
+    "mini_evaluation.png": [
+      [
+        80.0,
+        80.0,
+        90.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        50.0,
+        50.0,
+        25.0,
+        25.0,
+        25.0,
+        12.5
+      ],
+      [
+        61.0072,
+        791.5073500000001,
+        774.3396
+      ],
+      []
+    ],
+    "model_comparison.png": [
+      [
+        80.0,
+        80.0,
+        90.0
+      ]
+    ],
+    "error_rates.png": [
+      [
+        0.0,
+        0.0,
+        0.0,
+        50.0,
+        50.0,
+        25.0,
+        25.0,
+        25.0,
+        12.5
+      ]
+    ],
+    "inference_latency.png": [
+      [
+        61.0072,
+        791.5073500000001,
+        774.3396
+      ]
+    ],
+    "category_performance.png": [
+      [
+        50.0,
+        50.0,
+        25.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    ]
+  },
+  "checks": [
+    "All summary metrics recomputed from CSV",
+    "Every plotted bar checked",
+    "Combined category table checked",
+    "Input hashes unchanged",
+    "Existing figure code executed"
+  ]
+}

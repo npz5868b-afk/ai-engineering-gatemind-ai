@@ -1,0 +1,41 @@
+{
+  "purpose": "checkpoint restore only",
+  "scored_inputs": 0,
+  "runtime": {
+    "python": "3.14.4",
+    "platform": "Windows",
+    "torch": "2.13.0+cpu",
+    "torchvision": "0.28.0+cpu",
+    "pillow": "12.3.0",
+    "device": "CPU",
+    "threads": 4,
+    "precision": "FP32",
+    "batch": 1,
+    "inference_boundary": "Model forward only after decoded RGB conversion and model-specific preprocessing",
+    "provider_calls": 0,
+    "energy_or_local_tco": null
+  },
+  "candidates": {
+    "mobile23": {
+      "status": "restored",
+      "sha256": "0aa957c78e23044f0ef26883172dd1127c2f903e9e968bcee2dbf009078a993e",
+      "epoch": 23,
+      "parameters": 3036738,
+      "restore_seconds": 0.534
+    },
+    "frozen15": {
+      "status": "restored",
+      "sha256": "674a384d94baf0dc98bd2e21bb49bd74d6c2c4b52fca27eba4d22a7b56d29fa4",
+      "epoch": 15,
+      "parameters": 85800194,
+      "restore_seconds": 9.424
+    },
+    "partial16": {
+      "status": "restored",
+      "sha256": "35a243148c001692048964163076be7d05ada325f27d135dc6024db89952e30e",
+      "epoch": 16,
+      "parameters": 85800194,
+      "restore_seconds": 10.643
+    }
+  }
+}

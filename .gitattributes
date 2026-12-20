@@ -10,3 +10,16 @@
 /docs/week4_coverage_by_source.png binary
 /notebooks/week3_corpus_handoff.ipynb text eol=lf
 /notebooks/week4_quality.ipynb text eol=lf
+/evaluation/week5_*.json text eol=lf
+# Retain the byte hash of the specification sealed before inference.
+/evaluation/week5_private_eval.json text eol=crlf
+# Keep the measured-summary byte hash recorded by the figure execution audit.
+/evaluation/week5_evaluation_summary.json text eol=crlf
+/evaluation/week5_evaluation_results.csv text eol=lf
+/docs/week5_*.md text eol=lf
+/docs/week5_model_selection_decision_record.pdf binary
+/docs/week5_model_selection_decision_record.docx binary
+/notebooks/week5_model_selection.ipynb text eol=lf
+/requirements-week5.txt text eol=lf
+/src/week5_*.py text eol=lf
+/tests/test_week5_pad_eval.py text eol=lf

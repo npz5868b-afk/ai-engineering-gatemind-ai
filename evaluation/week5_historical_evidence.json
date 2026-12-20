@@ -1,0 +1,209 @@
+{
+  "scope": "Historical development evidence. No private mini-evaluation inputs or results.",
+  "method": "Recomputed confusion and error rates from archived logs, joined by original identifier in memory, exported aggregates only.",
+  "source_sha256": {
+    "research/pad/PAD008/PAD008C/B200_evidence/metrics.csv": "1e167e904c6c7230fda7e849963f7ce963bd80aacb528b04b1a686fdb40f241b",
+    "research/pad/PAD010/PAD010D_FINAL/PAD010D_final_evidence_verified/final_addendum/verified_metrics.csv": "36b1e4de235b0dbab586182ac27aaf1629fa28272e3c6be6a1751e8a60c3bd9f",
+    "research/pad/PAD008/PAD008C/B200_evidence/predictions.csv": "7439b1e562b67ccde7b5d43cdf10c54347c3f528694016be47774db27543b617",
+    "research/pad/PAD010/PAD010D_FINAL/PAD010D_final_evidence_verified/results/predictions.csv": "d7bde34b303c1fe7748d45ddf0bbee676e6df1c1aa09d4add24d26b7f9c02266",
+    "research/pad/PAD008/PAD008C/B200_evidence/run.json": "b3690cb7bfc439d2836983c0517ab14371f713c61bc58e77857cd73258179c8f",
+    "research/pad/PAD010/PAD010D_FINAL/PAD010D_final_evidence_verified/sealed/seal.json": "046c66087803e3808b47d755d757d1d43a16e97c5c0e9c7936c639a124f70d9a",
+    "research/pad/PAD012/DATASET_AVAILABILITY_AUDIT.md": "194483912264e364d61e41aa0e30a86821363660f778e353b75b64b28d4787c3",
+    "research/pad/PAD013/PAD013B_R2/LOCAL_VERIFICATION.md": "7a6fa3cbc968dd78702bcaf12d9dab3d09a5006a1761496d88361ffa8fe5fe07"
+  },
+  "models": [
+    {
+      "model": "mobile23",
+      "n": 50941,
+      "tn": 16674,
+      "fp": 4,
+      "fn": 17,
+      "tp": 34246,
+      "accuracy": 0.9995877583871537,
+      "APCER": 0.0004961620406852874,
+      "BPCER": 0.0002398369109005876,
+      "ACER": 0.0003679994757929375,
+      "ROC_AUC_from_audited_report": 0.9999978169122203,
+      "archived_spoof_strata": {
+        "1": {
+          "count": 3803,
+          "false_accept": 1
+        },
+        "10": {
+          "count": 4444,
+          "false_accept": 0
+        },
+        "2": {
+          "count": 3245,
+          "false_accept": 9
+        },
+        "3": {
+          "count": 2993,
+          "false_accept": 1
+        },
+        "4": {
+          "count": 3637,
+          "false_accept": 0
+        },
+        "5": {
+          "count": 3074,
+          "false_accept": 3
+        },
+        "6": {
+          "count": 3226,
+          "false_accept": 0
+        },
+        "7": {
+          "count": 3287,
+          "false_accept": 2
+        },
+        "8": {
+          "count": 3515,
+          "false_accept": 1
+        },
+        "9": {
+          "count": 3039,
+          "false_accept": 0
+        }
+      }
+    },
+    {
+      "model": "frozen15",
+      "n": 50941,
+      "tn": 16514,
+      "fp": 164,
+      "fn": 357,
+      "tp": 33906,
+      "accuracy": 0.9897724818908149,
+      "APCER": 0.010419402854391035,
+      "BPCER": 0.009833313346924092,
+      "ACER": 0.010126358100657564,
+      "ROC_AUC_from_audited_report": 0.9994506178666906,
+      "archived_spoof_strata": {
+        "1": {
+          "count": 3803,
+          "false_accept": 38
+        },
+        "10": {
+          "count": 4444,
+          "false_accept": 66
+        },
+        "2": {
+          "count": 3245,
+          "false_accept": 70
+        },
+        "3": {
+          "count": 2993,
+          "false_accept": 35
+        },
+        "4": {
+          "count": 3637,
+          "false_accept": 9
+        },
+        "5": {
+          "count": 3074,
+          "false_accept": 21
+        },
+        "6": {
+          "count": 3226,
+          "false_accept": 2
+        },
+        "7": {
+          "count": 3287,
+          "false_accept": 74
+        },
+        "8": {
+          "count": 3515,
+          "false_accept": 25
+        },
+        "9": {
+          "count": 3039,
+          "false_accept": 17
+        }
+      }
+    },
+    {
+      "model": "partial16",
+      "n": 50941,
+      "tn": 16619,
+      "fp": 59,
+      "fn": 127,
+      "tp": 34136,
+      "accuracy": 0.9963487171433619,
+      "APCER": 0.003706622303943029,
+      "BPCER": 0.003537594435783667,
+      "ACER": 0.003622108369863348,
+      "ROC_AUC_from_audited_report": 0.9999256437677366,
+      "archived_spoof_strata": {
+        "1": {
+          "count": 3803,
+          "false_accept": 16
+        },
+        "10": {
+          "count": 4444,
+          "false_accept": 14
+        },
+        "2": {
+          "count": 3245,
+          "false_accept": 33
+        },
+        "3": {
+          "count": 2993,
+          "false_accept": 13
+        },
+        "4": {
+          "count": 3637,
+          "false_accept": 0
+        },
+        "5": {
+          "count": 3074,
+          "false_accept": 5
+        },
+        "6": {
+          "count": 3226,
+          "false_accept": 2
+        },
+        "7": {
+          "count": 3287,
+          "false_accept": 23
+        },
+        "8": {
+          "count": 3515,
+          "false_accept": 19
+        },
+        "9": {
+          "count": 3039,
+          "false_accept": 2
+        }
+      }
+    }
+  ],
+  "fs_historical_runtime": {
+    "frozen": {
+      "evaluation_seconds": 176.02395029598847,
+      "fit_seconds": 27737.425880767987,
+      "peak_allocated_bytes": 512957952,
+      "peak_reserved_bytes": 671088640,
+      "selection_seconds": 3221.5337089989916,
+      "training_peak_allocated_bytes": 546533888,
+      "training_peak_reserved_bytes": 715128832
+    },
+    "partial": {
+      "evaluation_seconds": 177.6841712379828,
+      "fit_seconds": 30850.39574907202,
+      "peak_allocated_bytes": 512957952,
+      "peak_reserved_bytes": 671088640,
+      "selection_seconds": 3119.148402700026,
+      "training_peak_allocated_bytes": 770144256,
+      "training_peak_reserved_bytes": 874512384
+    }
+  },
+  "cohort": {
+    "samples": 50941,
+    "bona_fide": 16678,
+    "spoof": 34263,
+    "exact_cross_split_exclusions": 147,
+    "pad008_ordered_cohort_sha256": "d3718ee6c87af72aeb9c94fb0ff5db102982df4f94eb6fb5df0c36349f324b21",
+    "pad010d_seal_sha256": "046c66087803e3808b47d755d757d1d43a16e97c5c0e9c7936c639a124f70d9a"
+  }
+}

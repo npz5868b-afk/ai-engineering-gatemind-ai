@@ -1,0 +1,114 @@
+{
+  "status": "executed_review_required",
+  "runtime": {
+    "python": "3.14.4",
+    "platform": "Windows",
+    "torch": "2.13.0+cpu",
+    "torchvision": "0.28.0+cpu",
+    "pillow": "12.3.0",
+    "device": "CPU",
+    "threads": 4,
+    "precision": "FP32",
+    "batch": 1,
+    "inference_boundary": "Model forward only after decoded RGB conversion and model-specific preprocessing",
+    "provider_calls": 0,
+    "energy_or_local_tco": null
+  },
+  "source": "week5_evaluation_results.csv",
+  "models": {
+    "mobile23": {
+      "planned": 10,
+      "attempted": 10,
+      "completed": 10,
+      "scored": 10,
+      "errors": 0,
+      "accuracy_scored": 0.8,
+      "correct_over_planned": 0.8,
+      "apcer": 0.0,
+      "bpcer": 0.5,
+      "acer": 0.25,
+      "median_forward_ms": 61.0072,
+      "by_category": {
+        "bona_fide": {
+          "planned": 4,
+          "scored": 4,
+          "error_rate_scored": 0.5
+        },
+        "mobile_replay": {
+          "planned": 3,
+          "scored": 3,
+          "error_rate_scored": 0.0
+        },
+        "display_replay": {
+          "planned": 3,
+          "scored": 3,
+          "error_rate_scored": 0.0
+        }
+      }
+    },
+    "frozen15": {
+      "planned": 10,
+      "attempted": 10,
+      "completed": 10,
+      "scored": 10,
+      "errors": 0,
+      "accuracy_scored": 0.8,
+      "correct_over_planned": 0.8,
+      "apcer": 0.0,
+      "bpcer": 0.5,
+      "acer": 0.25,
+      "median_forward_ms": 791.5073500000001,
+      "by_category": {
+        "bona_fide": {
+          "planned": 4,
+          "scored": 4,
+          "error_rate_scored": 0.5
+        },
+        "mobile_replay": {
+          "planned": 3,
+          "scored": 3,
+          "error_rate_scored": 0.0
+        },
+        "display_replay": {
+          "planned": 3,
+          "scored": 3,
+          "error_rate_scored": 0.0
+        }
+      }
+    },
+    "partial16": {
+      "planned": 10,
+      "attempted": 10,
+      "completed": 10,
+      "scored": 10,
+      "errors": 0,
+      "accuracy_scored": 0.9,
+      "correct_over_planned": 0.9,
+      "apcer": 0.0,
+      "bpcer": 0.25,
+      "acer": 0.125,
+      "median_forward_ms": 774.3396,
+      "by_category": {
+        "bona_fide": {
+          "planned": 4,
+          "scored": 4,
+          "error_rate_scored": 0.25
+        },
+        "mobile_replay": {
+          "planned": 3,
+          "scored": 3,
+          "error_rate_scored": 0.0
+        },
+        "display_replay": {
+          "planned": 3,
+          "scored": 3,
+          "error_rate_scored": 0.0
+        }
+      }
+    }
+  },
+  "spec_sha256": "09c091e4fc9ab774edee026452d8acee42328502f9d4d856e42ba20e7c798471",
+  "cohort_lock_sha256": "7bc4e5530725f97dd683ae7dc21e31f43ea3271c252ab35a4ebfaace650c671f",
+  "results_sha256": "4681d2d6ba6dd67308ddd1f18c25cbb582521cc893e59c902d9c3c2fd0b29a4c",
+  "scope": "Small external coursework evaluation; fixed argmax; no training or tuning; integration HOLD because BPCER exceeds 10% for all candidates"
+}

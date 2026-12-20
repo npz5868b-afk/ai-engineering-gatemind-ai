@@ -1,0 +1,21 @@
+{
+  "source_sha256": "e0735b529d5aed02c20fc16ff667af967d56f45224c570167813f72d3094e00d",
+  "editable_sha256": "96b71461aaae8dbb949d915b594c964a4f2b15d81b9d2089b4f8a8d81e207a85",
+  "changed_package_members": [
+    "word/document.xml",
+    "word/media/image7.png"
+  ],
+  "preserved": "UTM logo, styles, fonts, bold and italic run properties, paragraph spacing, margins, captions, section settings, footers and page fields",
+  "changes": "Approved citation/chart edits, duplicate-full-stop correction and measured first-forward latency note. Original formatting properties preserved.",
+  "export_application": "Microsoft Word 16.0",
+  "pdf_sha256": "1e1c0854b7115858eddf1a859d417041c3ae97fcf33ff8c7a7cb2c3fd1de7ff1",
+  "export_command": "export_word.ps1 -Source <editable DOCX> -Output <PDF>",
+  "exported_at_recorded_utc": "2026-12-20T11:53:43.248776+00:00",
+  "total_pages": 7,
+  "cover_pages": 1,
+  "main_report_pages": 6,
+  "student": "NG PI ZHEN",
+  "matric": "A24AI0116",
+  "visual_inspection": "All seven final Word-exported pages inspected locally",
+  "edit_scope": "Per-cell evidence references, equivalent concise table wording, verified chart and figure-audit reference only"
+}

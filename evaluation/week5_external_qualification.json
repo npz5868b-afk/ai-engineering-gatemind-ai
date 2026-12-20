@@ -1,0 +1,35 @@
+{
+  "decision": "coursework_permitted_with_limits",
+  "development_rows_checked": 494189,
+  "converted_rows_checked": 494189,
+  "exact_matches": 0,
+  "near_candidates": 6,
+  "checks": "source bytes SHA-256, decoded RGB dimensions+pixels SHA-256, 64-bit dHash Hamming <=5",
+  "fingerprint_inventory_sha256": "02ff14338cd4976dd58095e3274bfc6d071f9f7b9e653b3e31d7b56fe22fd139",
+  "source_selection_sha256": "6d8eb87b221110a2fc33e0bd1e5ad07acca5c8aa84ba8c3686665e137210030e",
+  "limits": [
+    "No complete VGGFace2 or ImageNet pretraining roster is available.",
+    "Publisher supplies categories but no verified per-person identity/session links or consent forms.",
+    "No known training/tuning image match found within verified GateMind fingerprints. Identity independence remains unverified.",
+    "Related source portraits or sessions may exist across preview videos; ten files are ten inputs, not ten independent subjects."
+  ],
+  "unresolved_near_candidates": 0,
+  "reviewed_near_rejections": 6,
+  "near_review": "Six raw/converted view pairs correspond to three distinct development images. Full-frame visual review found different scenes, media geometry and content. Rejected as perceptual-hash collisions. No identity-independence claim.",
+  "dataset": "AxonData/face-anti-spoofing-dataset",
+  "revision": "89d658fffa10ee93cc3010e53741d435fbadd3f6",
+  "license": "CC-BY-NC-4.0",
+  "source_card_sha256": "660c8fe799c5cedf9c8171c663fa8074baed47aa3319766734b6440adb303536",
+  "alternative": {
+    "dataset": "UniDataPro/asian-face-presentation-attack-detection",
+    "revision": "992217da38d3872aaaf3b126a60fd72ae7bdedba",
+    "license": "CC-BY-NC-ND-4.0",
+    "status": "not selected; preview has only two genuine recordings; primary supplies requested coverage; no alternate media downloaded"
+  },
+  "selection": "four numeric-first selfies; first three lexicographic videos in each replay directory; no outcome-based selection",
+  "frames": "one real decoded frame at or after 50% stream duration per video; four original selfies; no generated media",
+  "annotation": "Haar proposals; visual review and four visible-face corrections before any PAD run; private ROI CSV",
+  "scope": "Local noncommercial small external coursework evaluation; no FYP benchmark consumption or training",
+  "consent": "Not independently verified",
+  "media_publication": "excluded"
+}

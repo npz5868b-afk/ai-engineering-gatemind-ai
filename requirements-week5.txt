@@ -1,0 +1,11 @@
+# Versions used by the recorded Windows CPU run. Python 3.14.4.
+--extra-index-url https://download.pytorch.org/whl/cpu
+torch==2.13.0+cpu
+torchvision==0.28.0+cpu
+numpy==2.5.2
+Pillow==12.3.0
+matplotlib==3.10.8
+# Notebook verification dependencies are separate from model inference.
+nbformat==5.10.4
+nbclient==0.10.4
+ipykernel==7.4.0
