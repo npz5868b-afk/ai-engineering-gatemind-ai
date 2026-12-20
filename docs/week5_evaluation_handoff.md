@@ -20,7 +20,7 @@ The notebook verifies the saved genuine inference receipt and recomputes summary
 
 ## Gate and review
 
-All thirty model/input pairs completed with zero technical failures. All three candidates exceeded the proposed BPCER limit. Partial FS-VFM has the lowest observed ACER and is the provisional next investigation candidate. Integration remains HOLD. Coursework results and report passed independent final review, with source, consent, small-sample and identity-overlap limits disclosed. No Colab inference execution is claimed. GitHub publication is authorised following the final review.
+All thirty model/input pairs completed with zero technical failures. All three candidates exceeded the proposed BPCER limit. Partial FS-VFM has the lowest observed ACER and is the provisional next investigation candidate. Integration remains HOLD. The results document the source, consent, sample-size and identity-overlap limitations. No Colab inference execution is claimed.
 
 ## Figure verification and final report
 

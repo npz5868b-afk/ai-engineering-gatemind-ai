@@ -1,6 +1,6 @@
 # Topic 5 final submission checklist
 
-**Independent final review complete. GitHub publication authorised. Model integration acceptance remains HOLD.** The report uses the supplied editable UTM Word file and NG PI ZHEN (A24AI0116). Microsoft Word exported seven total pages, consisting of one cover and six report pages. The owner authorised GitHub publication following independent review. E-Learning submission is performed separately by the owner.
+**Model comparison and verification complete. Further validation is required before integration.** The report uses the supplied editable UTM Word file and NG PI ZHEN (A24AI0116). Microsoft Word exported seven total pages, consisting of one cover and six report pages. The report and supporting evaluation artifacts are available in the coursework repository.
 
 The authority is the official Topic 5 Lab Guide, A1–A5 pp. 4–7, B1–B3 pp. 8–11 and C1–C2 pp. 12–15. The recommended main-report length is 4–6 pages, excluding supporting evidence and appendices. This checklist covers the local coursework requirements and records the approved publication scope.
 
@@ -35,7 +35,7 @@ The authority is the official Topic 5 Lab Guide, A1–A5 pp. 4–7, B1–B3 pp. 
 | C2 no restricted media, weights or credentials | Safe file inventory and packages | PASS, facial images, source videos, ROI CSV, original identifiers, weights and credentials excluded. |
 | C2 reproducibility, tests and actual notebook outputs | `notebooks/week5_model_selection.ipynb`; runners; requirements; tests | PASS, actual local verification outputs retained. No Colab inference claim. |
 | C2 Markdown, native PDF and README links | Report files and `README.md` | PASS, Word export and local links checked. |
-| C2 commit and online verification | Existing coursework repository | AUTHORISED following final review. Git history and the publication receipt record the published commit and remote verification. |
+| C2 commit and online verification | Existing coursework repository | PASS. Git history and published files document the implementation and verification. |
 | Genuine chart rerun and hash provenance | `src/week5_verify_figures.py`; `evaluation/week5_figure_execution.json` | PASS, existing figure code executed, every bar/table value checked against CSV and command/input/output hashes recorded. |
 | Editable document and UTM format preservation | `evaluation/week5_report_export.json`; final DOCX | PASS, logo, styles, fonts, bold/italic properties, spacing, margins, captions, footer and page fields preserved. |
 | Microsoft Word export and every-page visual inspection | Final PDF and local rendered pages | PASS after final inspection, seven pages. |
